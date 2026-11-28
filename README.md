@@ -14,3 +14,7 @@ Tein uusia haaroja ja yhdistelin niitä vaikka minä vahingossa aikaisemmin olin
 Oppisin käyttämään vs codessa miten saan githubiin repoon yhdistettyä, tehdä muutoksia ja tehdyksi uusia tiedostoja ja muuttamalla niitä.
 Kanssa oppisin, että haaroissa pitää olla erittäin tarkka, etten vaan pullaa väärään haraan.
 Näissä versohallinta asioissa pitää olla erittäin tarkka, että ei tulisi mittän ongelmia esim. Jos teen ryhmä projektia niin sanon, että älkää muokatko tätä tiedostoa, sillä teen sitä tällä hetkellä.
+
+Tehnyt:
+Tuomas Ranta
+opiskelunumero:27916
