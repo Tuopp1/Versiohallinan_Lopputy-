@@ -1,0 +1,2 @@
+Minun tavoitteeni on, että miten käytetään versiohallinan työkaluja vs codessa.
+Mutta myös tutkia uusia työkaluja ja miten saisin ne mahdollisimman kivuttomasti toimimaan.
